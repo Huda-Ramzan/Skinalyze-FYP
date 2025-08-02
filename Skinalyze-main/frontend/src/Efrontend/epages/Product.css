@@ -1,0 +1,111 @@
+/* Product.css */
+
+/* Main Product Page Layout */
+.product_container {
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f4faff;
+  display: flex;
+  flex-direction: column; /* Stack everything properly */
+  align-items: center;
+}
+
+/* Top Image Container */
+.top-image-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column; /* Stack image and product details */
+  align-items: center;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.top-product-image {
+  width: 100%;
+  max-width: 700px; /* Make top image bigger */
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.top-product-image:hover {
+  transform: scale(1.02);
+}
+
+/* Product Details */
+.product-detail {
+  display: flex;
+  flex-direction: column; /* Stack text below image */
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+}
+
+/* Similar Products Section */
+.product-grid-container {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+}
+
+/* Grid Layout for Similar Products */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 20px;
+  justify-items: center;
+}
+
+/* Individual Product Cards */
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  margin-top: 10px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 14px;
+  background-color:rgb(128, 128, 128);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover, .btn:hover {
+  opacity: 0.85;
+}

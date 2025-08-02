@@ -1,0 +1,120 @@
+/* Dashboard Layout */
+.dashboard {
+  display: flex;
+  height: 100vh; /* Keep full viewport height */
+  width: 100vw;
+  font-family: Arial, sans-serif;
+  overflow: hidden; /* Prevent full page scrolling */
+}
+
+/* Sidebar */
+.dashboard-sidebar {
+  width: 250px;
+  min-width: 250px; /* Prevent shrinking */
+  background: #617473;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  height: 95vh; /* Make sidebar take full height */
+  position: fixed; /* Keeps sidebar fixed in place */
+  left: 0;
+  top: 0;
+}
+
+/* Content Wrapper with Rounded Box */
+.dashboard-content-container {
+  flex-grow: 1;
+  margin-left: 250px; /* Offset for sidebar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #617473;
+  height: 100vh;
+  padding: 20px;
+}
+
+/* Main Content (Rounded Container) */
+.dashboard-content {
+  width: 90%;
+  max-width: 1200px;
+  height: 90vh; /* Ensures full height for scrolling */
+  padding: 20px;
+  padding-bottom: 3rem;
+  background: #f8f9fa;
+  color: #333;
+  border-radius: 16px; /* ✅ Rounded corners for content */
+  /* Slight shadow for depth */
+  padding-bottom: 2rem;
+ 
+   
+   
+}
+
+/* Sidebar Menu */
+.dashboard-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.dashboard-menu {
+  flex-grow: 1;
+}
+
+.dashboard-menu-item {
+  display: block;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.dashboard-menu-item.active,
+.dashboard-menu-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Footer */
+.dashboard-footer {
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 10px;
+}
+
+/* Content Section */
+.dashboard-content h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* Tip Box */
+.dashboard-tip-box {
+  background: #617473;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-tip-box h2 {
+  color: #28a745;
+  margin-bottom: 10px;
+}
+
+.dashboard-tip-box p {
+  margin: 5px 0;
+}
+
+.dashboard-link {
+  color: #28a745;
+  text-decoration: none;
+}
+
+.dashboard-link:hover {
+  text-decoration: underline;
+}

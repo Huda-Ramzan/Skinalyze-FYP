@@ -1,0 +1,72 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@chakra-ui/react": "^3.2.3",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@formspree/react": "^2.5.1",
+    "@reduxjs/toolkit": "^2.5.1",
+    "@tanstack/react-query": "^5.62.7",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^14.5.2",
+    "axios": "^1.7.9",
+    "bootstrap": "^5.3.3",
+    "draft-js": "^0.11.7",
+    "framer-motion": "^11.13.5",
+    "gsap": "^3.12.5",
+    "js-cookie": "^3.0.5",
+    "magic-sdk": "^28.19.1",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-confetti": "^6.1.0",
+    "react-copy-to-clipboard": "^5.1.0",
+    "react-dom": "^18.3.1",
+    "react-fast-marquee": "^1.6.5",
+    "react-hot-toast": "^2.5.2",
+    "react-icons": "^5.4.0",
+    "react-loading-skeleton": "^3.5.0",
+    "react-particles": "^2.12.2",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.0.2",
+    "react-scripts": "^5.0.1",
+    "react-slick": "^0.30.2",
+    "react-tsparticles": "^2.12.2",
+    "redux": "^5.0.1",
+    "rimraf": "^6.0.1",
+    "simple-peer": "^9.11.1",
+    "slick-carousel": "^1.8.1",
+    "socket.io-client": "^4.8.1",
+    "tsparticles": "^3.7.1",
+    "web-vitals": "^4.2.4"
+  },
+  "scripts": {
+    "start": "set NODE_PATH=src && react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@babel/plugin-transform-private-methods": "^7.25.9",
+    "npm-force-resolutions": "^0.0.10",
+    "nth-check": "^2.0.1",
+    "postcss": "^8.4.31",
+    "vite": "^6.0.3",
+    "webpack-dev-server": "^5.1.0"
+  }
+}

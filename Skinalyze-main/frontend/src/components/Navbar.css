@@ -1,0 +1,45 @@
+.navbar {
+    position: fixed;
+    top: 2rem;
+    left: 3rem;
+    right: 3rem;
+    width: 90%;
+    z-index: 1000;
+    backdrop-filter: blur(10px); /* Blur the background */
+    background: rgba(231, 226, 226, 0.3); /* Slightly opaque white */
+    padding: 0.5rem 1.5rem; /* Increase padding to make the navbar thicker */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add shadow for a sleek effect */
+    border-style:initial;
+  }
+  
+  .navbar-container {
+    display: flex;
+    justify-content: flex-end; /* Align buttons to the right */
+    align-items: center; /* Vertically center content */
+  }
+  
+  .navbar-buttons {
+    display: flex;
+    gap: 1.5rem; /* Add spacing between buttons */
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-right: 0.7rem;
+  }
+  
+  .navbar-button {
+    padding: 1rem 2rem; /* Adjust button size */
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: #575f5d; /* Green background for buttons */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out, transform 0.2s;
+  }
+  
+  .navbar-button:hover {
+    background-color: #474d4b; /* Darker green on hover */
+    transform: scale(1.05); /* Slight scaling effect */
+  }
+  
