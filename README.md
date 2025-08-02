@@ -17,8 +17,7 @@ It also includes an **online doctor consultation module** and an **integrated eC
   - Users can book online consultations with dermatologists.  
 
 - **Integrated eCommerce System**  
-  - Browse recommended products, add to cart, and confirm orders.  
-  - Supports payments via **Easypaisa, JazzCash, and Bank Transfer**.  
+  - Browse recommended products, add to cart, and confirm orders.    
 
 - **Dynamic Product Filtering**  
   - Instantly filter products by category without page reload.  
@@ -29,20 +28,16 @@ It also includes an **online doctor consultation module** and an **integrated eC
 
 **Frontend:**  
 - React.js  
-- Tailwind CSS  
+- CSS  
 
 **Backend:**  
 - Django & Django REST Framework (DRF)  
 - Python (Machine Learning Model for skin analysis)  
 
-**Database:**  
-- PostgreSQL / SQLite (for Django backend)  
-- MongoDB / Local JSON (for products, optional)  
-
 **Other Tools:**  
 - Git & GitHub for Version Control  
 - Heroku (for hosting recommendation API)  
-
+- hosting Azure
 ---
 
 Installation & Setup
